@@ -33,3 +33,7 @@
 * **end** (optional): `(date|long) date`,
 * **width**: `(int) width-pixels`
 * **interval**:`[(str) val1, (str) val2, ...]`
+
+# Examples
+* [Simple Example](https://github.com/markoliverbrawn/moby-timeline/blob/master/examples/example-01.html)
+* [Full Example](https://github.com/markoliverbrawn/moby-timeline/blob/master/examples/example-02.html)
