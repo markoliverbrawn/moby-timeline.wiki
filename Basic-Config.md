@@ -1,5 +1,5 @@
 ## Config Object:
-* **colorMode**: (str)_`rainbow|random`
+* **colorMode**: (str) `rainbow|random`
 * **colors** (optional): (hex) `[000000, ..., ffffff]`
 * **loadFunction** (optional): `(function) customLoader`
 * **startDate** (optional): `(date) date`
